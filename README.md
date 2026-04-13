@@ -27,7 +27,7 @@ dinâmica de cor de fundo.
 
 1. Clone o repositório:
 ```bash
-   git clone https://github.com/LaraAlves22/nome-do-repo.git
+   git clone https://github.com/LaraAlves22/Cubo_3D-Computa-o_Visual.git
 ```
 2. Compile com o Makefile:
 ```bash
